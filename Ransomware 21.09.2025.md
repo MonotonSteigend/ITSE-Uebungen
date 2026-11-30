@@ -1,0 +1,1 @@
+![[Drawing 2026-09-21 09.41.04.excalidraw]]
