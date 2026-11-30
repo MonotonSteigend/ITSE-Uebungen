@@ -61,3 +61,17 @@ done
 
 1.  Mit if und -z überprüfen ob ein Subnetz übergeben wurde, wenn nicht dann syntax ausgeben und exit.
 2. Weil wir ein /24 Subnetz annehmen haben wir 254 IP-Adressen die wir pingen müssen (256-2 wegen Netzwerkadresse und Broadcast).
+
+## Übung  2.3 (ping-Skript – Erweiterungen)
+
+## Info (nmap)
+
+## Übung  2.4 (Host Discovery)
+
+## Übung  2.4 (Host Discovery)
+
+## Übung  2.5 (Host Discovery mit ARP)
+
+## Übung  2.6 (Alternativen)
+
+## Übung  2.7 (Firewall)
