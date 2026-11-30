@@ -1,19 +1,22 @@
 # Host Discovery
 
 Name: Enrico Weiser
+
 Klasse: 4AHITS
+
 Fach: ITSE
+
 Aufgabenstellung: https://www.franzmatejka.at/htl/doc/ITSI_4/itsi4-lab/01_pingscan.html
 
 ## Vorbereitung
 ### Kali VM
 - Hostname: kali
 - IP-Adresse: 192.168.10.51
-![[kalivm-conf.png|461]]
+![kali config](/kalivm-conf.png)
 ### Metasploitable VM
 - Hostname: metasploitable
 - IP-Adresse: 192.168.10.53#
-![[metasploitablevm-conf.png|460]]
+![metasploitable config](/metasploitablevm-conf.png)
 
 ## Übung 2.1 (ping)
 Quelle: https://www.w3schools.com/bash/bash_ping.php
