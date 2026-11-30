@@ -12,11 +12,15 @@ Aufgabenstellung: https://www.franzmatejka.at/htl/doc/ITSI_4/itsi4-lab/01_pingsc
 ### Kali VM
 - Hostname: kali
 - IP-Adresse: 192.168.10.51
+
 ![kali config](kalivm-conf.png)
+
 ### Metasploitable VM
 - Hostname: metasploitable
-- IP-Adresse: 192.168.10.53#
+- IP-Adresse: 192.168.10.53
+
 ![metasploitable config](metasploitablevm-conf.png)
+
 
 ## Übung 2.1 (ping)
 Quelle: https://www.w3schools.com/bash/bash_ping.php
